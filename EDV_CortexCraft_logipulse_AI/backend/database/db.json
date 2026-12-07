@@ -1,0 +1,32 @@
+{
+  "shipments": [
+    {
+      "shipment_id": "SHIP-20260227-4081DB",
+      "industry": "medicine",
+      "origin": "Mumbai",
+      "destination": "Delhi",
+      "eta_minutes": 120,
+      "delay_risk_percent": 17.2,
+      "risk_level": "Low",
+      "recommended_route": "Highway + Emergency Corridor",
+      "financial_risk": 12900.0,
+      "confidence_score": 0.94,
+      "features_used": {
+        "distance_km": 170.3,
+        "traffic_score": 3.0,
+        "hospital_distance_km": 5.0,
+        "emergency_score": 8.0
+      },
+      "timestamp": "2026-02-27T18:05:02.818189+00:00",
+      "priority": "high"
+    }
+  ],
+  "feedbacks": [],
+  "users": [
+    {
+      "username": "admin",
+      "password": "logipulse2026",
+      "role": "admin"
+    }
+  ]
+}
